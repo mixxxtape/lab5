@@ -1,3 +1,5 @@
+//Mishyna Daryna K-24 variant 25
+
 #include <iostream>
 #include <future>
 #include <thread>
@@ -56,3 +58,4 @@ int main() {
     work();
     return 0;
 }
+
